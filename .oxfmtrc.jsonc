@@ -1,0 +1,5 @@
+{
+    // Markdown line breaks are authored, not reflowed: a prose edit then shows as a
+    // one-line diff instead of a rewrapped paragraph.
+    "proseWrap": "never"
+}
