@@ -44,10 +44,10 @@ Inside the project:
 
 ## Optional: a local copy of the HIG
 
-The agent reads Apple's Human Interface Guidelines from developer.apple.com unless a mirror is installed next to this skill. The `apple-hig` skill from [mac-dev-skills](https://github.com/markmals/mac-dev-skills) is one:
+The agent reads Apple's Human Interface Guidelines from developer.apple.com unless a mirror is installed next to this skill. The `apple-hig` skill from [mac-dev-skills](https://github.com/proj-theseus/mac-dev-skills) is one:
 
 ```bash
-npx skills add markmals/mac-dev-skills --skill apple-hig
+npx skills add proj-theseus/mac-dev-skills --skill apple-hig
 ```
 
 ## License
